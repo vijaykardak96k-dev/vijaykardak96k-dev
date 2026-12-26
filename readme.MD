@@ -27,7 +27,7 @@ Passionate about building scalable, reliable, and automated cloud systems.
 ### 🌐 Connect with Me
 
 <p align="left">
-<a href="https://linkedin.com/in/Vijay Kardak" target="blank">
+<a href="https://www.linkedin.com/in/vijay-kardak-9b3817393/" target="blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
 </a>
 <a href="mailto:vijaykardak96k@gmail.com" target="blank">
